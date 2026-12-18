@@ -2,28 +2,34 @@
 
 **Robotics & Mechatronics Engineer** · Dubai, UAE · [LinkedIn](https://www.linkedin.com/in/afwadh/)
 
-I build controllers for mobile robots and embedded devices. I’m especially interested in how robots can use sensor feedback to adapt to changing terrain.
+I build controllers for mobile robots and embedded devices. I use simulation, sensor recordings and hardware prototypes to test how they respond when conditions change.
 
-## Agricultural robot navigation
+## [Agricultural robot navigation](https://github.com/Afwadh4701/agricultural-robot-navigation-ros)
 
-For my MSc dissertation at Heriot-Watt University Dubai, I used **ROS Noetic and Gazebo** to test how a wheeled robot navigates soft sand, uneven ground and ruts.
+For my MSc Robotics dissertation at Heriot-Watt University Dubai, I compared DWA and TEB on a simulated Jackal driving over soft sand, uneven ground and ruts. **DWA finished faster in 23 of 24 test conditions** on average. **TEB stopped closer to the goal in all 24.**
 
-I compared two local planners. **DWA** finished faster on average in **23 of 24 test conditions**. **TEB** stopped closer to the goal on average in **all 24**.
+I wrote a Python supervisor that adjusts the robot’s speed and acceleration limits using odometry and motion feedback. In the diagonal rut crossing, it reduced mean speed by **11.7%** and added **9.3 seconds** to the trip.
 
-I wrote a Python controller that adjusts DWA’s speed and acceleration limits when the robot shows signs of wheel slip or rough motion. When the robot crossed ruts diagonally, the controller reduced average speed by **11.7%** and added **9.3 seconds** to the trip.
+[Explore the ROS nodes](https://github.com/Afwadh4701/agricultural-robot-navigation-ros/tree/main/scripts) · [Check the results](https://github.com/Afwadh4701/agricultural-robot-navigation-ros/blob/main/docs/RESULTS.md)
+
+## [Intelligent Robotics · e-puck controllers](https://github.com/Afwadh4701/webots-epuck-controllers)
+
+Our team tested line following, light seeking and evolutionary control in Webots. I focused on the neural controller’s **fitness function and sensory inputs**. In a separate 60-second recording, the rule-based controller returned to the line twice after following an obstacle’s edge.
+
+[See the controller states](https://github.com/Afwadh4701/webots-epuck-controllers/blob/main/docs/line-states.png) · [Read the fitness function](https://github.com/Afwadh4701/webots-epuck-controllers/blob/main/evolutionary-control/controllers/epuck_starter/fitness.py)
 
 ## [Temperature-controlled fan](https://github.com/Afwadh4701/temperature-controlled-fan-system)
 
-I wrote the **AVR C** firmware for an ATmega328P that reads a DHT11 sensor and adjusts fan speed using PWM. My **Python desktop app** plots live readings in Tkinter and sends manual speed commands over UART.
+I built an **ATmega328P** fan controller in AVR C and a **Python** desktop dashboard. The board reads temperature and humidity, adjusts motor power with PWM and accepts manual commands over UART. You can try the dashboard without the hardware.
 
-[View the circuit](https://github.com/Afwadh4701/temperature-controlled-fan-system/blob/main/assets/circuit-schematic.png) · [Read the firmware](https://github.com/Afwadh4701/temperature-controlled-fan-system/blob/main/firmware/main.c) · [Explore the Python app](https://github.com/Afwadh4701/temperature-controlled-fan-system/blob/main/gui/pythonapp.py)
+[Watch the prototype](https://youtu.be/PRpInFFTKfk) · [Try the demo](https://github.com/Afwadh4701/temperature-controlled-fan-system#try-the-dashboard-without-a-board) · [Read the firmware](https://github.com/Afwadh4701/temperature-controlled-fan-system/blob/main/firmware/main.c)
 
 <details>
-<summary><strong>More projects in robotics and machine learning</strong></summary>
+<summary><strong>More work in robotics, computer vision and machine learning</strong></summary>
 
-- **Letter sorting gantry** · I modelled a three-axis gantry in Webots and helped program its control sequence in MATLAB and Stateflow. Our team placed letters within **1.8 mm** of the target in simulation.
-- **Mobile robot controllers** · I compared behaviour-based and evolutionary control in Webots. The behaviour-based e-puck completed **five trials without a collision**.
-- **Food image classification and calorie prediction** · Our team's EfficientNetB0 model reached **88.27% accuracy across 17 classes**. Our random forest predicted calories from nutrition data with **R² ≈ 0.98**.
+- **Image processing in MATLAB** · I compared three skeleton extraction methods on nine silhouettes and studied how Fourier descriptors preserve the outline of a shape.
+- **Letter sorting gantry** · I helped model a three-axis gantry in Webots and program its control sequence in MATLAB and Stateflow. Our team placed letters within **1.8 mm** of the target in simulation.
+- **Food image classification and calorie prediction** · Our team’s EfficientNetB0 model reached **88.27% accuracy across 17 classes**. Our random forest predicted calories from nutrition data with **R² ≈ 0.98**.
 
 </details>
 
