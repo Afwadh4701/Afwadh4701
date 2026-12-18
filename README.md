@@ -24,14 +24,16 @@ I built an **ATmega328P** fan controller in AVR C and a **Python** desktop dashb
 
 [Watch the prototype](https://youtu.be/PRpInFFTKfk) · [Try the demo](https://github.com/Afwadh4701/temperature-controlled-fan-system#try-the-dashboard-without-a-board) · [Read the firmware](https://github.com/Afwadh4701/temperature-controlled-fan-system/blob/main/firmware/main.c)
 
-<details>
-<summary><strong>More work in robotics, computer vision and machine learning</strong></summary>
+## [Image processing in MATLAB](https://github.com/Afwadh4701/matlab-image-processing)
 
-- **Image processing in MATLAB** · I compared three skeleton extraction methods on nine silhouettes and studied how Fourier descriptors preserve the outline of a shape.
+I compared three ways to extract the skeletons of **nine silhouettes**. I also tested how much detail a shape retains when compressed. With just ten Fourier coefficients, I reconstructed a 44-point cross with a root mean square error of **0.017 pixels**.
+
+[See the reconstruction](https://github.com/Afwadh4701/matlab-image-processing/blob/main/descriptor-comparison.png) · [Explore the MATLAB scripts](https://github.com/Afwadh4701/matlab-image-processing/tree/main/transforms)
+
+## Team projects
+
 - **Letter sorting gantry** · I helped model a three-axis gantry in Webots and program its control sequence in MATLAB and Stateflow. Our team placed letters within **1.8 mm** of the target in simulation.
-- **Food image classification and calorie prediction** · Our team’s EfficientNetB0 model reached **88.27% accuracy across 17 classes**. Our random forest predicted calories from nutrition data with **R² ≈ 0.98**.
-
-</details>
+- **Data mining and machine learning** · Our team’s EfficientNetB0 model classified food images across **17 classes with 88.27% accuracy**. Our random forest predicted calories from nutrition data with **R² ≈ 0.98**.
 
 <details>
 <summary><strong>Education and experience</strong></summary>
