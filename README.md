@@ -10,7 +10,7 @@
 <p align="center">
 <a href="https://github.com/Afwadh4701/Afwadh4701/blob/main/docs/Afwadh_Vezhapilly_Basheer_Robotics_Resume.pdf"><picture><source media="(max-width: 615px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/field/resume-small.svg"><img src="./assets/field/resume.svg" alt="View résumé"></picture></a>
 <a href="https://www.linkedin.com/in/afwadh/"><picture><source media="(max-width: 615px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/field/network-small.svg"><img src="./assets/field/network.svg" alt="LinkedIn"></picture></a>
-<a href="https://youtu.be/PRpInFFTKfk"><picture><source media="(max-width: 615px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/field/video-small.svg"><img src="./assets/field/video.svg" alt="Watch the fan prototype"></picture></a>
+<a href="https://afwadh4701.github.io/"><picture><source media="(max-width: 615px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/field/portfolio-small.svg"><img src="./assets/field/portfolio.svg" alt="Open my robotics portfolio"></picture></a>
 </p>
 
 I build mobile robot controllers, vision systems and embedded hardware. I completed my **MSc in Robotics at Heriot-Watt University Dubai in 2026**. The cover illustrates my dissertation project, a simulated rover crossing soft sand and wheel ruts.
