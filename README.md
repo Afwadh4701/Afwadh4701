@@ -1,6 +1,10 @@
 <p align="center">
-<img src="./assets/field/identity.svg" alt="Afwadh Vezhapilly Basheer · Robotics and Mechatronics Engineer · Dubai, UAE" width="100%"><br>
-<a href="https://github.com/Afwadh4701/agricultural-robot-navigation-ros"><img src="./assets/field/date-grove.jpg" alt="Cover illustration of the simulated agricultural rover driving between date palms" width="100%"></a>
+<a href="https://github.com/Afwadh4701/agricultural-robot-navigation-ros">
+  <picture>
+    <source media="(max-width: 615px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/field/mobile.jpg">
+    <img src="./assets/field/desktop.jpg" alt="Afwadh Vezhapilly Basheer · Robotics and Mechatronics Engineer · Dubai, UAE. Illustration of my simulated agricultural rover. Open the navigation project." width="100%">
+  </picture>
+</a>
 </p>
 
 <p align="center">
