@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 150" width="840" height="150" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+  <title>Evolving an e-puck controller</title><desc>I expanded the robot’s sensor inputs and designed a fitness function that rewards progress and discourages spinning.</desc>
+<rect x=".75" y=".75" width="838.5" height="148.5" rx="15" fill="#0c1c28" stroke="#284554" stroke-width="1.5"/>
+<g transform="translate(13 13) scale(.47)">
+<defs>
+ <linearGradient id="base" x2="1" y2="0.42"><stop stop-color="#091924"/><stop offset="1" stop-color="#0c2737"/></linearGradient>
+ <linearGradient id="metal" x2="0.25" y2="1"><stop stop-color="#f3fffb"/><stop offset="1" stop-color="#91bcc2"/></linearGradient>
+ <linearGradient id="amber" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#ffcd75"/><stop offset="1" stop-color="#ed7b31"/></linearGradient>
+ <linearGradient id="rim" x1="0" y1="0" x2="0.45" y2="1"><stop stop-color="#2a5364"/><stop offset="1" stop-color="#061521"/></linearGradient>
+ <linearGradient id="lid" x1="0" x2="1" y2=".2"><stop stop-color="#1e4251"/><stop offset="0.35" stop-color="#547984"/><stop offset=".66" stop-color="#1d3b48"/><stop offset="1" stop-color="#0b1926"/></linearGradient>
+ <radialGradient id="v"><stop stop-color="#32d5c6" stop-opacity=".22"/><stop offset="1" stop-color="#32d5c6" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M0 0H44 M0 0V44" stroke="#7dcee2" stroke-opacity=".11" stroke-width="1.5"/><circle cx="0" cy="0" r="2.4" fill="#86e5ee" fill-opacity=".3"/></pattern>
+ <linearGradient id="fade"><stop stop-color="#091924"/><stop offset=".49" stop-color="#091924" stop-opacity=".72"/><stop offset=".78" stop-color="#091924" stop-opacity="0"/></linearGradient>
+ </defs>
+<clipPath id="outer"><rect width="420" height="263" rx="18"/></clipPath><g clip-path="url(#outer)">
+<rect x="0" y="0" width="420" height="263" rx="0" fill="url(#base)" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="420" height="263" rx="0" fill="url(#grid)" stroke="none" stroke-width="1" />
+<ellipse cx="221" cy="133" rx="261" ry="201" fill="url(#v)" stroke="none" stroke-width="1" />
+<path d="M17 22h12M23 16v12" fill="none" stroke="#57959c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M17 241h12M23 235v12" fill="none" stroke="#57959c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M390 22h12M396 16v12" fill="none" stroke="#57959c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M390 241h12M396 235v12" fill="none" stroke="#57959c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-15 196C121 206 159 129 208 128C284 126 291 45 439 68" fill="none" stroke="#6997a0" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-15 196C121 206 159 129 208 128C284 126 291 45 439 68" fill="none" stroke="#eef7f7" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 8"/>
+<path d="M309.00 66.72 L348.00 78.42 L348.00 121.42 L309.00 109.72Z" fill="#f19b56" stroke="#071823" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M348.00 78.42 L384.00 59.70 L384.00 102.70 L348.00 121.42Z" fill="#b05c39" stroke="#071823" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M345.00 48.00 L384.00 59.70 L348.00 78.42 L309.00 66.72Z" fill="#ffcf95" stroke="#071823" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(172 142) rotate(-24)" >
+<path d="M84.46 -58.709999999999994A103 103 0 0 1 84.46 58.709999999999994" fill="none" stroke="#59e7d0" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" opacity=".74"/>
+<path d="M100.86 -70.11A123 123 0 0 1 100.86 70.11" fill="none" stroke="#59e7d0" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" opacity=".74"/>
+<path d="M117.25999999999999 -81.50999999999999A143 143 0 0 1 117.25999999999999 81.50999999999999" fill="none" stroke="#59e7d0" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" opacity=".74"/>
+<rect x="-28" y="-88" width="55" height="25" rx="6" fill="#253c48" stroke="#eef7f7" stroke-width="2" />
+<path d="M-20 -83v15" fill="none" stroke="#89adad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-12 -83v15" fill="none" stroke="#89adad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-4 -83v15" fill="none" stroke="#89adad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M4 -83v15" fill="none" stroke="#89adad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M12 -83v15" fill="none" stroke="#89adad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M20 -83v15" fill="none" stroke="#89adad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="-28" y="61" width="55" height="25" rx="6" fill="#253c48" stroke="#eef7f7" stroke-width="2" />
+<path d="M-20 66v15" fill="none" stroke="#89adad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-12 66v15" fill="none" stroke="#89adad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-4 66v15" fill="none" stroke="#89adad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M4 66v15" fill="none" stroke="#89adad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M12 66v15" fill="none" stroke="#89adad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M20 66v15" fill="none" stroke="#89adad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="0" cy="0" rx="79" ry="79" fill="url(#metal)" stroke="#081824" stroke-width="3" />
+<ellipse cx="0" cy="0" rx="67" ry="67" fill="#18545a" stroke="#081824" stroke-width="3" />
+<g transform="rotate(22.5)" >
+<rect x="56" y="-9" width="20" height="18" rx="2" fill="#081824" stroke="#85b0b2" stroke-width="1.4" />
+<ellipse cx="71" cy="0" rx="3" ry="3" fill="#ffac59" stroke="none" stroke-width="1" />
+</g>
+<g transform="rotate(67.5)" >
+<rect x="56" y="-9" width="20" height="18" rx="2" fill="#081824" stroke="#85b0b2" stroke-width="1.4" />
+<ellipse cx="71" cy="0" rx="3" ry="3" fill="#ffac59" stroke="none" stroke-width="1" />
+</g>
+<g transform="rotate(112.5)" >
+<rect x="56" y="-9" width="20" height="18" rx="2" fill="#081824" stroke="#85b0b2" stroke-width="1.4" />
+<ellipse cx="71" cy="0" rx="3" ry="3" fill="#ffac59" stroke="none" stroke-width="1" />
+</g>
+<g transform="rotate(157.5)" >
+<rect x="56" y="-9" width="20" height="18" rx="2" fill="#081824" stroke="#85b0b2" stroke-width="1.4" />
+<ellipse cx="71" cy="0" rx="3" ry="3" fill="#ffac59" stroke="none" stroke-width="1" />
+</g>
+<g transform="rotate(202.5)" >
+<rect x="56" y="-9" width="20" height="18" rx="2" fill="#081824" stroke="#85b0b2" stroke-width="1.4" />
+<ellipse cx="71" cy="0" rx="3" ry="3" fill="#ffac59" stroke="none" stroke-width="1" />
+</g>
+<g transform="rotate(247.5)" >
+<rect x="56" y="-9" width="20" height="18" rx="2" fill="#081824" stroke="#85b0b2" stroke-width="1.4" />
+<ellipse cx="71" cy="0" rx="3" ry="3" fill="#ffac59" stroke="none" stroke-width="1" />
+</g>
+<g transform="rotate(292.5)" >
+<rect x="56" y="-9" width="20" height="18" rx="2" fill="#081824" stroke="#85b0b2" stroke-width="1.4" />
+<ellipse cx="71" cy="0" rx="3" ry="3" fill="#ffac59" stroke="none" stroke-width="1" />
+</g>
+<g transform="rotate(337.5)" >
+<rect x="56" y="-9" width="20" height="18" rx="2" fill="#081824" stroke="#85b0b2" stroke-width="1.4" />
+<ellipse cx="71" cy="0" rx="3" ry="3" fill="#ffac59" stroke="none" stroke-width="1" />
+</g>
+<g transform="rotate(0)" >
+<path d="M-18 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-9 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M9 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M18 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(90)" >
+<path d="M-18 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-9 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M9 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M18 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(180)" >
+<path d="M-18 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-9 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M9 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M18 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(270)" >
+<path d="M-18 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-9 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M9 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M18 -26v-7" fill="none" stroke="#eef7f7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<rect x="-28" y="-28" width="56" height="56" rx="4" fill="#081824" stroke="#6fa7af" stroke-width="2" />
+<path d="M-10 -12L14 0L-10 12Z" fill="#59e7d0" stroke="#59e7d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="-47" cy="0" rx="4" ry="4" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="47" cy="0" rx="4" ry="4" fill="#eef7f7" stroke="none" stroke-width="1" />
+</g>
+</g>
+
+</g>
+<text x="234" y="34" fill="#69e1d1" font-size="14" font-weight="600" letter-spacing="0.17" xml:space="preserve">Team project   /   Webots  ·  Python  ·  NumPy</text>
+<text x="233" y="68" fill="#eff7fd" font-size="26.5" font-weight="700" letter-spacing="-0.65" xml:space="preserve">Evolving an e-puck controller</text>
+<path d="M1 17 17 1 M2 1h15v15" transform="translate(789 25) scale(1.1)" fill="none" stroke="#6fe8d5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="234" y="99" fill="#c6d7e3" font-size="17.4" font-weight="400" letter-spacing="0" xml:space="preserve">I expanded the robot’s sensor inputs and designed a fitness</text>
+<text x="234" y="123" fill="#c6d7e3" font-size="17.4" font-weight="400" letter-spacing="0" xml:space="preserve">function that rewards progress and discourages spinning.</text>
+</svg>

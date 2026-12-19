@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 143 42" width="143" height="42" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+  <title>View résumé</title><desc>View résumé</desc>
+<rect x=".75" y=".75" width="141.5" height="40.5" rx="9" fill="#69e1d1" stroke="#69e1d1" stroke-width="1.5"/>
+<path transform="translate(16 11.8) scale(.77)" d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6" fill="none" stroke="#061821" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="41" y="26.2" fill="#061821" font-size="14.4" font-weight="700" letter-spacing="-0.2" xml:space="preserve">View résumé</text>
+</svg>

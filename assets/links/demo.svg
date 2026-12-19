@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 143 42" width="143" height="42" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+  <title>Fan demo</title><desc>Fan demo</desc>
+<rect x=".75" y=".75" width="141.5" height="40.5" rx="9" fill="#0c1d29" stroke="#345667" stroke-width="1.5"/>
+<path transform="translate(20 11.8) scale(.77)" d="M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0 M10 7.8l6 4.2-6 4.2z" fill="none" stroke="#ffb870" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="26.2" fill="#eff8fc" font-size="14.4" font-weight="700" letter-spacing="-0.2" xml:space="preserve">Fan demo</text>
+</svg>

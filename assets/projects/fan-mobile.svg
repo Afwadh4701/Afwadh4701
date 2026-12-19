@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 178" width="360" height="178" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+  <title>Temperature-controlled fan</title><desc>I built a fan that adjusts its speed as the room warms up. A desktop dashboard lets you take over manually.</desc>
+<rect x=".75" y=".75" width="358.5" height="176.5" rx="15" fill="#0c1c28" stroke="#284554" stroke-width="1.5"/>
+<g transform="translate(238 14) scale(.25)">
+<defs>
+ <linearGradient id="base" x2="1" y2="0.42"><stop stop-color="#091924"/><stop offset="1" stop-color="#0c2737"/></linearGradient>
+ <linearGradient id="metal" x2="0.25" y2="1"><stop stop-color="#f3fffb"/><stop offset="1" stop-color="#91bcc2"/></linearGradient>
+ <linearGradient id="amber" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#ffcd75"/><stop offset="1" stop-color="#ed7b31"/></linearGradient>
+ <linearGradient id="rim" x1="0" y1="0" x2="0.45" y2="1"><stop stop-color="#2a5364"/><stop offset="1" stop-color="#061521"/></linearGradient>
+ <linearGradient id="lid" x1="0" x2="1" y2=".2"><stop stop-color="#1e4251"/><stop offset="0.35" stop-color="#547984"/><stop offset=".66" stop-color="#1d3b48"/><stop offset="1" stop-color="#0b1926"/></linearGradient>
+ <radialGradient id="v"><stop stop-color="#32d5c6" stop-opacity=".22"/><stop offset="1" stop-color="#32d5c6" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M0 0H44 M0 0V44" stroke="#7dcee2" stroke-opacity=".11" stroke-width="1.5"/><circle cx="0" cy="0" r="2.4" fill="#86e5ee" fill-opacity=".3"/></pattern>
+ <linearGradient id="fade"><stop stop-color="#091924"/><stop offset=".49" stop-color="#091924" stop-opacity=".72"/><stop offset=".78" stop-color="#091924" stop-opacity="0"/></linearGradient>
+ </defs>
+<clipPath id="outer"><rect width="420" height="263" rx="18"/></clipPath><g clip-path="url(#outer)">
+<rect x="0" y="0" width="420" height="263" rx="0" fill="url(#base)" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="420" height="263" rx="0" fill="url(#grid)" stroke="none" stroke-width="1" />
+<ellipse cx="221" cy="133" rx="261" ry="201" fill="url(#v)" stroke="none" stroke-width="1" />
+<path d="M17 22h12M23 16v12" fill="none" stroke="#57959c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M17 241h12M23 235v12" fill="none" stroke="#57959c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M390 22h12M396 16v12" fill="none" stroke="#57959c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M390 241h12M396 235v12" fill="none" stroke="#57959c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="rotate(0 210 131.5)" >
+<path d="M39 57h25l25 -25h64" fill="none" stroke="#5fbfb6" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="39" cy="57" rx="6" ry="6" fill="#081824" stroke="#59e7d0" stroke-width="2" />
+<path d="M59 91h30l25 -25h64" fill="none" stroke="#5fbfb6" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="59" cy="91" rx="6" ry="6" fill="#081824" stroke="#59e7d0" stroke-width="2" />
+<path d="M39 125h35l25 -25h64" fill="none" stroke="#5fbfb6" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="39" cy="125" rx="6" ry="6" fill="#081824" stroke="#59e7d0" stroke-width="2" />
+<path d="M59 159h40l25 -25h64" fill="none" stroke="#5fbfb6" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="59" cy="159" rx="6" ry="6" fill="#081824" stroke="#59e7d0" stroke-width="2" />
+<path d="M39 193h45l25 -25h64" fill="none" stroke="#5fbfb6" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="39" cy="193" rx="6" ry="6" fill="#081824" stroke="#59e7d0" stroke-width="2" />
+</g>
+<g transform="rotate(180 210 131.5)" >
+<path d="M39 57h25l25 -25h64" fill="none" stroke="#5fbfb6" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="39" cy="57" rx="6" ry="6" fill="#081824" stroke="#59e7d0" stroke-width="2" />
+<path d="M59 91h30l25 -25h64" fill="none" stroke="#5fbfb6" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="59" cy="91" rx="6" ry="6" fill="#081824" stroke="#59e7d0" stroke-width="2" />
+<path d="M39 125h35l25 -25h64" fill="none" stroke="#5fbfb6" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="39" cy="125" rx="6" ry="6" fill="#081824" stroke="#59e7d0" stroke-width="2" />
+<path d="M59 159h40l25 -25h64" fill="none" stroke="#5fbfb6" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="59" cy="159" rx="6" ry="6" fill="#081824" stroke="#59e7d0" stroke-width="2" />
+<path d="M39 193h45l25 -25h64" fill="none" stroke="#5fbfb6" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="39" cy="193" rx="6" ry="6" fill="#081824" stroke="#59e7d0" stroke-width="2" />
+</g>
+<g transform="translate(210 131.5)" >
+<rect x="-103" y="-103" width="206" height="206" rx="20" fill="#16303e" stroke="#87adb6" stroke-width="3" />
+<ellipse cx="-87" cy="-87" rx="7" ry="7" fill="#081824" stroke="#eef7f7" stroke-width="2" />
+<path d="M-90 -90l6 6" fill="none" stroke="#8ab8b9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="-87" cy="87" rx="7" ry="7" fill="#081824" stroke="#eef7f7" stroke-width="2" />
+<path d="M-90 84l6 6" fill="none" stroke="#8ab8b9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="87" cy="-87" rx="7" ry="7" fill="#081824" stroke="#eef7f7" stroke-width="2" />
+<path d="M84 -90l6 6" fill="none" stroke="#8ab8b9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="87" cy="87" rx="7" ry="7" fill="#081824" stroke="#eef7f7" stroke-width="2" />
+<path d="M84 84l6 6" fill="none" stroke="#8ab8b9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="0" cy="0" rx="92" ry="92" fill="#081824" stroke="#668b97" stroke-width="3" />
+<g transform="rotate(0.0)" >
+<path d="M-10 -16Q-57 -56 -29 -77Q-13 -86 11 -82Q24 -79 18 -65Q6 -39 12 -20Z" fill="url(#metal)" stroke="#081824" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(51.42857142857143)" >
+<path d="M-10 -16Q-57 -56 -29 -77Q-13 -86 11 -82Q24 -79 18 -65Q6 -39 12 -20Z" fill="url(#metal)" stroke="#081824" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(102.85714285714286)" >
+<path d="M-10 -16Q-57 -56 -29 -77Q-13 -86 11 -82Q24 -79 18 -65Q6 -39 12 -20Z" fill="url(#metal)" stroke="#081824" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(154.28571428571428)" >
+<path d="M-10 -16Q-57 -56 -29 -77Q-13 -86 11 -82Q24 -79 18 -65Q6 -39 12 -20Z" fill="url(#metal)" stroke="#081824" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(205.71428571428572)" >
+<path d="M-10 -16Q-57 -56 -29 -77Q-13 -86 11 -82Q24 -79 18 -65Q6 -39 12 -20Z" fill="url(#metal)" stroke="#081824" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(257.14285714285717)" >
+<path d="M-10 -16Q-57 -56 -29 -77Q-13 -86 11 -82Q24 -79 18 -65Q6 -39 12 -20Z" fill="url(#metal)" stroke="#081824" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(308.57142857142856)" >
+<path d="M-10 -16Q-57 -56 -29 -77Q-13 -86 11 -82Q24 -79 18 -65Q6 -39 12 -20Z" fill="url(#metal)" stroke="#081824" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<ellipse cx="0" cy="0" rx="29" ry="29" fill="#173849" stroke="#081824" stroke-width="3" />
+<ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#amber)" stroke="none" stroke-width="1" />
+<ellipse cx="0" cy="0" rx="12" ry="12" fill="none" stroke="#081824" stroke-width="2" />
+</g>
+</g>
+
+</g>
+<text x="16" y="38" fill="#eff7fd" font-size="20" font-weight="700" letter-spacing="-0.55" xml:space="preserve">Temperature-</text><text x="16" y="60" fill="#eff7fd" font-size="20" font-weight="700" letter-spacing="-0.55" xml:space="preserve">controlled fan</text><path d="M1 17 17 1 M2 1h15v15" transform="translate(325 147) scale(0.92)" fill="none" stroke="#6fe8d5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 74H220" stroke="#274452"/><text x="16" y="96" fill="#c6d7e3" font-size="15.1" font-weight="400" letter-spacing="0" xml:space="preserve">I built a fan that adjusts its speed as the</text>
+<text x="16" y="117" fill="#c6d7e3" font-size="15.1" font-weight="400" letter-spacing="0" xml:space="preserve">room warms up. A desktop dashboard</text>
+<text x="16" y="138" fill="#c6d7e3" font-size="15.1" font-weight="400" letter-spacing="0" xml:space="preserve">lets you take over manually.</text>
+<text x="16" y="163" fill="#69e1d1" font-size="12.3" font-weight="600" letter-spacing="0" xml:space="preserve">ATmega328P  ·  Embedded C  ·  Python</text>
+</svg>

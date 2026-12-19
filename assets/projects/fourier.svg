@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 150" width="840" height="150" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+  <title>Shape reconstruction in MATLAB</title><desc>I used 10 Fourier coefficients to recover a 44-point outline. The root mean square displacement was 0.017 pixels.</desc>
+<rect x=".75" y=".75" width="838.5" height="148.5" rx="15" fill="#0c1c28" stroke="#284554" stroke-width="1.5"/>
+<g transform="translate(13 13) scale(.47)">
+<defs>
+ <linearGradient id="base" x2="1" y2="0.42"><stop stop-color="#091924"/><stop offset="1" stop-color="#0c2737"/></linearGradient>
+ <linearGradient id="metal" x2="0.25" y2="1"><stop stop-color="#f3fffb"/><stop offset="1" stop-color="#91bcc2"/></linearGradient>
+ <linearGradient id="amber" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#ffcd75"/><stop offset="1" stop-color="#ed7b31"/></linearGradient>
+ <linearGradient id="rim" x1="0" y1="0" x2="0.45" y2="1"><stop stop-color="#2a5364"/><stop offset="1" stop-color="#061521"/></linearGradient>
+ <linearGradient id="lid" x1="0" x2="1" y2=".2"><stop stop-color="#1e4251"/><stop offset="0.35" stop-color="#547984"/><stop offset=".66" stop-color="#1d3b48"/><stop offset="1" stop-color="#0b1926"/></linearGradient>
+ <radialGradient id="v"><stop stop-color="#32d5c6" stop-opacity=".22"/><stop offset="1" stop-color="#32d5c6" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M0 0H44 M0 0V44" stroke="#7dcee2" stroke-opacity=".11" stroke-width="1.5"/><circle cx="0" cy="0" r="2.4" fill="#86e5ee" fill-opacity=".3"/></pattern>
+ <linearGradient id="fade"><stop stop-color="#091924"/><stop offset=".49" stop-color="#091924" stop-opacity=".72"/><stop offset=".78" stop-color="#091924" stop-opacity="0"/></linearGradient>
+ </defs>
+<clipPath id="outer"><rect width="420" height="263" rx="18"/></clipPath><g clip-path="url(#outer)">
+<rect x="0" y="0" width="420" height="263" rx="0" fill="url(#base)" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="420" height="263" rx="0" fill="url(#grid)" stroke="none" stroke-width="1" />
+<ellipse cx="221" cy="133" rx="261" ry="201" fill="url(#v)" stroke="none" stroke-width="1" />
+<path d="M17 22h12M23 16v12" fill="none" stroke="#57959c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M17 241h12M23 235v12" fill="none" stroke="#57959c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M390 22h12M396 16v12" fill="none" stroke="#57959c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M390 241h12M396 235v12" fill="none" stroke="#57959c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M142.15 106.19 L146.44 96.80 L152.03 88.10 L158.80 80.30 L166.60 73.53 L175.30 67.94 L184.69 63.65 L194.61 60.74 L204.83 59.27 L215.17 59.27 L225.39 60.74 L235.31 63.65 L244.70 67.94 L253.40 73.53 L261.20 80.30 L267.97 88.10 L273.56 96.80 L277.85 106.19 L280.76 116.11 L282.23 126.33 L282.23 136.67 L280.76 146.89 L277.85 156.81 L273.56 166.20 L267.97 174.90 L261.20 182.70 L253.40 189.47 L244.70 195.06 L235.31 199.35 L225.39 202.26 L215.17 203.73 L204.83 203.73 L194.61 202.26 L184.69 199.35 L175.30 195.06 L166.60 189.47 L158.80 182.70 L152.03 174.90 L146.44 166.20 L142.15 156.81 L139.24 146.89 L137.77 136.67 L137.77 126.33 L139.24 116.11Z" fill="none" stroke="#61a2b8" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/>
+<path d="M137.54 107.06 L155.68 104.37 L170.27 103.41 L178.78 100.28 L181.91 91.77 L182.87 77.18 L185.56 59.04 L192.48 42.27 L203.59 32.18 L216.41 32.18 L227.52 42.27 L234.44 59.04 L237.13 77.18 L238.09 91.77 L241.22 100.28 L249.73 103.41 L264.32 104.37 L282.46 107.06 L299.23 113.98 L309.32 125.09 L309.32 137.91 L299.23 149.02 L282.46 155.94 L264.32 158.63 L249.73 159.59 L241.22 162.72 L238.09 171.23 L237.13 185.82 L234.44 203.96 L227.52 220.73 L216.41 230.82 L203.59 230.82 L192.48 220.73 L185.56 203.96 L182.87 185.82 L181.91 171.23 L178.78 162.72 L170.27 159.59 L155.68 158.63 L137.54 155.94 L120.77 149.02 L110.68 137.91 L110.68 125.09 L120.77 113.98Z" fill="none" stroke="#ffac59" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M134.64 106.18 L151.39 106.58 L167.71 106.55 L184.52 106.02 L185.05 89.21 L185.08 72.89 L184.68 56.14 L184.61 39.06 L201.56 38.98 L218.44 38.98 L235.39 39.06 L235.32 56.14 L234.92 72.89 L234.95 89.21 L235.48 106.02 L252.29 106.55 L268.61 106.58 L285.36 106.18 L302.44 106.11 L302.52 123.06 L302.52 139.94 L302.44 156.89 L285.36 156.82 L268.61 156.42 L252.29 156.45 L235.48 156.98 L234.95 173.79 L234.92 190.11 L235.32 206.86 L235.39 223.94 L218.44 224.02 L201.56 224.02 L184.61 223.94 L184.68 206.86 L185.08 190.11 L185.05 173.79 L184.52 156.98 L167.71 156.45 L151.39 156.42 L134.64 156.82 L117.56 156.89 L117.48 139.94 L117.48 123.06 L117.56 106.11Z" fill="none" stroke="#59e7d0" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="134.64353754016463" cy="106.17597162847301" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="151.393346382811" cy="106.57883969543497" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="167.70844808309533" cy="106.54700062003486" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="184.51935566400724" cy="106.01935566400724" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="185.04700062003485" cy="89.2084480830953" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="185.07883969543497" cy="72.89334638281102" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="184.675971628473" cy="56.143537540164644" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="184.61149457823632" cy="39.055337680793" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="201.5616779914019" cy="38.98179828482361" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="218.43832200859813" cy="38.981798284823654" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="235.38850542176368" cy="39.055337680793016" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="235.324028371527" cy="56.143537540164644" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="234.92116030456506" cy="72.89334638281099" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="234.95299937996512" cy="89.20844808309536" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="235.4806443359928" cy="106.01935566400724" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="252.29155191690467" cy="106.54700062003486" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="268.606653617189" cy="106.57883969543498" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="285.35646245983537" cy="106.17597162847301" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="302.444662319207" cy="106.11149457823632" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="302.51820171517636" cy="123.06167799140187" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="302.51820171517636" cy="139.9383220085981" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="302.444662319207" cy="156.88850542176368" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="285.35646245983537" cy="156.824028371527" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="268.606653617189" cy="156.42116030456503" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="252.29155191690467" cy="156.45299937996515" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="235.4806443359928" cy="156.9806443359928" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="234.95299937996512" cy="173.79155191690467" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="234.92116030456506" cy="190.10665361718898" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="235.324028371527" cy="206.85646245983543" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="235.38850542176368" cy="223.944662319207" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="218.43832200859813" cy="224.01820171517636" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="201.5616779914019" cy="224.01820171517636" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="184.61149457823635" cy="223.944662319207" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="184.675971628473" cy="206.85646245983543" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="185.07883969543497" cy="190.106653617189" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="185.0470006200349" cy="173.79155191690467" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="184.51935566400724" cy="156.9806443359928" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="167.70844808309533" cy="156.45299937996512" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="151.393346382811" cy="156.42116030456503" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="134.64353754016463" cy="156.824028371527" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="117.555337680793" cy="156.88850542176368" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="117.48179828482364" cy="139.9383220085981" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="117.48179828482365" cy="123.06167799140191" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="117.55533768079299" cy="106.11149457823635" rx="3.7" ry="3.7" fill="#eef7f7" stroke="none" stroke-width="1" />
+<ellipse cx="44" cy="95.5" rx="3" ry="3" fill="#6197a1" stroke="none" stroke-width="1" />
+<ellipse cx="376" cy="95.5" rx="3" ry="3" fill="#6197a1" stroke="none" stroke-width="1" />
+<ellipse cx="44" cy="113.5" rx="3" ry="3" fill="#6197a1" stroke="none" stroke-width="1" />
+<ellipse cx="376" cy="113.5" rx="3" ry="3" fill="#6197a1" stroke="none" stroke-width="1" />
+<ellipse cx="44" cy="131.5" rx="3" ry="3" fill="#6197a1" stroke="none" stroke-width="1" />
+<ellipse cx="376" cy="131.5" rx="3" ry="3" fill="#6197a1" stroke="none" stroke-width="1" />
+<ellipse cx="44" cy="149.5" rx="3" ry="3" fill="#6197a1" stroke="none" stroke-width="1" />
+<ellipse cx="376" cy="149.5" rx="3" ry="3" fill="#6197a1" stroke="none" stroke-width="1" />
+<ellipse cx="44" cy="167.5" rx="3" ry="3" fill="#6197a1" stroke="none" stroke-width="1" />
+<ellipse cx="376" cy="167.5" rx="3" ry="3" fill="#6197a1" stroke="none" stroke-width="1" />
+</g>
+
+</g>
+<text x="234" y="34" fill="#69e1d1" font-size="14" font-weight="600" letter-spacing="0.17" xml:space="preserve">Image processing   /   Fourier descriptors  ·  Skeletons</text>
+<text x="233" y="68" fill="#eff7fd" font-size="26.5" font-weight="700" letter-spacing="-0.65" xml:space="preserve">Shape reconstruction in MATLAB</text>
+<path d="M1 17 17 1 M2 1h15v15" transform="translate(789 25) scale(1.1)" fill="none" stroke="#6fe8d5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="234" y="99" fill="#c6d7e3" font-size="17.4" font-weight="400" letter-spacing="0" xml:space="preserve">I used 10 Fourier coefficients to recover a 44-point outline.</text>
+<text x="234" y="123" fill="#c6d7e3" font-size="17.4" font-weight="400" letter-spacing="0" xml:space="preserve">The root mean square displacement was 0.017 pixels.</text>
+</svg>
