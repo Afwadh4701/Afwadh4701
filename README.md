@@ -4,14 +4,14 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Afwadh4701/Afwadh4701/blob/main/docs/Afwadh_Vezhapilly_Basheer_Robotics_Resume.pdf"><img src="./assets/field/resume.svg" alt="View résumé" width="32%"></a>
-<a href="https://www.linkedin.com/in/afwadh/"><img src="./assets/field/network.svg" alt="LinkedIn" width="32%"></a>
-<a href="https://youtu.be/PRpInFFTKfk"><img src="./assets/field/video.svg" alt="Watch the fan prototype" width="32%"></a>
+<a href="https://github.com/Afwadh4701/Afwadh4701/blob/main/docs/Afwadh_Vezhapilly_Basheer_Robotics_Resume.pdf"><picture><source media="(max-width: 615px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/field/resume-small.svg"><img src="./assets/field/resume.svg" alt="View résumé"></picture></a>
+<a href="https://www.linkedin.com/in/afwadh/"><picture><source media="(max-width: 615px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/field/network-small.svg"><img src="./assets/field/network.svg" alt="LinkedIn"></picture></a>
+<a href="https://youtu.be/PRpInFFTKfk"><picture><source media="(max-width: 615px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/field/video-small.svg"><img src="./assets/field/video.svg" alt="Watch the fan prototype"></picture></a>
 </p>
 
 I build mobile robot controllers, vision systems and embedded hardware. I completed my **MSc in Robotics at Heriot-Watt University Dubai in 2026**. The cover illustrates my dissertation project, a simulated rover crossing soft sand and wheel ruts.
 
-[Download my résumé (PDF)](https://github.com/Afwadh4701/Afwadh4701/raw/main/docs/Afwadh_Vezhapilly_Basheer_Robotics_Resume.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/afwadh/)
+[Download my résumé (PDF)](https://github.com/Afwadh4701/Afwadh4701/raw/main/docs/Afwadh_Vezhapilly_Basheer_Robotics_Resume.pdf)
 
 ## Robotics, vision and control
 
