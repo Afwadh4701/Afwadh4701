@@ -1,114 +1,60 @@
-<p align="center">
-<a href="https://github.com/Afwadh4701/agricultural-robot-navigation-ros">
-  <picture>
-    <source media="(max-width: 615px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/field/mobile.jpg">
-    <img src="./assets/field/desktop.jpg" alt="Afwadh Vezhapilly Basheer · Robotics and Mechatronics Engineer · Dubai, UAE. Illustration of my simulated agricultural rover. Open the navigation project." width="100%">
-  </picture>
-</a>
-</p>
+<a href="https://afwadh4701.github.io/"><picture>
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/rover-compact.svg">
+  <img src="assets/rover-header.svg" width="100%" alt="Afwadh Vezhapilly Basheer, Robotics and Mechatronics Engineer in Dubai. Concept drawing of my simulated agricultural rover.">
+</picture></a>
 
-<p align="center">
-<a href="https://github.com/Afwadh4701/Afwadh4701/blob/main/docs/Afwadh_Vezhapilly_Basheer_Robotics_Resume.pdf"><picture><source media="(max-width: 615px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/field/resume-small.svg"><img src="./assets/field/resume.svg" alt="View résumé"></picture></a>
-<a href="https://www.linkedin.com/in/afwadh/"><picture><source media="(max-width: 615px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/field/network-small.svg"><img src="./assets/field/network.svg" alt="LinkedIn"></picture></a>
-<a href="https://afwadh4701.github.io/"><picture><source media="(max-width: 615px)" srcset="https://raw.githubusercontent.com/Afwadh4701/Afwadh4701/main/assets/field/portfolio-small.svg"><img src="./assets/field/portfolio.svg" alt="Open my robotics portfolio"></picture></a>
-</p>
+**[Explore my portfolio](https://afwadh4701.github.io/)** · [View résumé](docs/Afwadh_Vezhapilly_Basheer_Robotics_Resume.pdf) · [Download PDF](https://github.com/Afwadh4701/Afwadh4701/raw/main/docs/Afwadh_Vezhapilly_Basheer_Robotics_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/afwadh/) · [Email](mailto:afwadh@gmail.com)
 
-I build mobile robot controllers, vision systems and embedded hardware. I completed my **MSc in Robotics at Heriot-Watt University Dubai in 2026**. The cover illustrates my dissertation project, a simulated rover crossing soft sand and wheel ruts.
+I’m **Afwadh Vezhapilly Basheer**, a robotics and mechatronics engineer in Dubai. I build mobile robot controllers, track objects with cameras and connect sensors to motors. I completed my MSc in Robotics at Heriot-Watt University Dubai in 2026.
 
-[Download my résumé (PDF)](https://github.com/Afwadh4701/Afwadh4701/raw/main/docs/Afwadh_Vezhapilly_Basheer_Robotics_Resume.pdf)
+## How a rover handles loose ground
 
-## Robotics, vision and control
+I compared two local planners on simulated farm tracks. **DWA finished sooner in 23 of 24 conditions. TEB stopped closer to the goal in all 24.** The exception on time was the full sand crossing. I also wrote a Python supervisor that adjusts speed and acceleration when the ground disrupts motion.
 
-<a href="https://github.com/Afwadh4701/agricultural-robot-navigation-ros"><img src="./assets/field/navigation.svg" alt="Agricultural robot navigation · Mean DWA and TEB travel times across three simulated scenarios · Open the ROS project" width="100%"></a>
-
-I compared two local planners in Gazebo. **DWA was faster on average in 23 of 24 conditions.** TEB stopped closer to the goal in all 24. I also wrote a Python supervisor that adjusts the rover’s speed and acceleration limits as it crosses rough ground.
+[Compare the 24 conditions](https://afwadh4701.github.io/#project/rover-navigation) · [ROS and Gazebo code](https://github.com/Afwadh4701/agricultural-robot-navigation-ros) · [Results and figures](https://github.com/Afwadh4701/agricultural-robot-navigation-ros/blob/main/docs/RESULTS.md)
 
 <details>
-<summary><strong>See the speed measurements and supervisor code</strong></summary>
+<summary>What changed when I slowed the rover down?</summary>
 
-On the diagonal rut crossing, the rover’s mean measured speed fell by **11.7%** and the trip took **9.28 seconds longer**. The planner still chose the route. Mean terrain risk fell in two supervised runs and rose slightly in the third.
+On the diagonal crossing, mean odometry speed fell by 11.7% and the trip took 9.28 seconds longer. Mean risk fell in two of the three supervised runs. I kept route selection with the planner.
 
-![Mean odometry speed for the three baseline and supervised DWA runs](https://raw.githubusercontent.com/Afwadh4701/agricultural-robot-navigation-ros/main/analysis/figures/supervisor_odom_speed_comparison.png)
-
-[ROS project](https://github.com/Afwadh4701/agricultural-robot-navigation-ros) · [All four plots](https://github.com/Afwadh4701/agricultural-robot-navigation-ros/blob/main/docs/RESULTS.md) · [Velocity supervisor](https://github.com/Afwadh4701/agricultural-robot-navigation-ros/blob/main/scripts/safety_velocity_supervisor.py)
+[Velocity supervisor](https://github.com/Afwadh4701/agricultural-robot-navigation-ros/blob/main/scripts/safety_velocity_supervisor.py) · [Measured speeds](https://github.com/Afwadh4701/agricultural-robot-navigation-ros/blob/main/analysis/figures/supervisor_odom_speed_comparison.png)
 
 </details>
 
-<a href="https://github.com/Afwadh4701/robotic-machine-vision"><img src="./assets/field/vision.svg" alt="Machine vision for robotics · Measured and filtered cup positions · Open the MATLAB and Python project" width="100%"></a>
+## Vision and embedded control
 
-I tracked a red cup across a table. A Kalman filter reduced jitter by **29.8%** in the Python replay, though the estimate briefly overshot when the cup stopped.
+**[Tracking a moving cup](https://github.com/Afwadh4701/robotic-machine-vision)**  
+I used OpenCV and a Kalman filter to reduce jitter by 29.8% in a video replay. The filter overshot when the cup stopped. In a separate stereo experiment I triangulated 3,439 points and measured 0.17 pixels of mean reprojection error.  
+[Watch the recording](https://github.com/Afwadh4701/robotic-machine-vision/blob/main/Robot.mp4) · [Compare tracks](https://afwadh4701.github.io/#project/machine-vision)
+
+**[Temperature-controlled fan](https://github.com/Afwadh4701/temperature-controlled-fan-system)**  
+I wired a DHT11 sensor and a motor driver to an Arduino Uno. My Embedded C firmware sets the output, and a Python dashboard lets the operator override it.  
+[Watch the prototype](https://youtu.be/PRpInFFTKfk) · [Try the temperature rule](https://afwadh4701.github.io/#project/fan-controller) · [Circuit](https://github.com/Afwadh4701/temperature-controlled-fan-system/blob/main/assets/circuit-schematic.png)
+
+**[Image processing in MATLAB](https://github.com/Afwadh4701/matlab-image-processing)**  
+I reconstructed a 44-point boundary using ten Fourier coefficients. The root mean square displacement was 0.017 pixels.  
+[Compare outlines](https://afwadh4701.github.io/#project/image-processing) · [Boundary code](https://github.com/Afwadh4701/matlab-image-processing/blob/main/transforms/fourier_boundary.m)
+
+## Team projects
+
+- **[Webots e-puck controllers](https://github.com/Afwadh4701/webots-epuck-controllers)** — I worked on the fitness function and sensor inputs for evolutionary control. Our separate rule-based controller returned to the line twice in a [60-second simulation](https://afwadh4701.github.io/#project/webots).
+- **[Letter sorting gantry](https://afwadh4701.github.io/#project/letter-sorting)** — I helped integrate the Webots model with MATLAB and Stateflow sequencing. We placed letters within 1.8 mm of the target in simulation. Our case study describes the handoff from conveyor to shelf.
+- **[Food classification and calorie prediction](https://github.com/Afwadh4701/food-classification-and-calorie-prediction)** — I compared Random Forest and XGBoost on nutrition labels. Our team also classified 17 food categories. [Compare the results](https://afwadh4701.github.io/#project/food-recognition) or [download the trained networks](https://github.com/Afwadh4701/food-classification-and-calorie-prediction/releases/tag/v1.0.0).
 
 <details>
-<summary><strong>Watch the recording and compare the tracks</strong></summary>
+<summary>My education and internships</summary>
 
-[Original 18-second clip](https://github.com/Afwadh4701/robotic-machine-vision/blob/main/Robot.mp4) · [Python tracker](https://github.com/Afwadh4701/robotic-machine-vision/blob/main/python/track.py) · [MATLAB experiments](https://github.com/Afwadh4701/robotic-machine-vision/tree/main/matlab)
+I earned a B.Tech in Robotics and Mechatronics at CHRIST University in Bangalore and spent six months at THWS in Schweinfurt studying machine vision and automation. I went on to study mobile robotics and control in Dubai.
 
-![The original measurements and the filtered track as the cup slows down](https://raw.githubusercontent.com/Afwadh4701/robotic-machine-vision/main/trajectory.png)
+I worked on Python development and machine learning at Strokx Technologies in 2022 and 2023. At Tenzotech, I analysed customer purchases and automated reports from December 2023 to March 2024.
 
-The video has no reference trajectory, so this test measures smoothness. In a separate [stereo reconstruction](https://github.com/Afwadh4701/robotic-machine-vision/blob/main/python/reconstruct.py), I triangulated **3,439 matches** from two calibrated views. The mean reprojection error was **0.17 pixels**.
+[Experience](https://afwadh4701.github.io/#experience) · [Education](https://afwadh4701.github.io/#education) · [Skills and project examples](https://afwadh4701.github.io/#skills)
 
 </details>
 
-<a href="https://github.com/Afwadh4701/webots-epuck-controllers"><img src="./assets/field/webots.svg" alt="e-puck controllers · The four controller states in a 60-second Webots recording · Open the team project" width="100%"></a>
+## Contact
 
-Our e-puck followed a line, steered around obstacles and found the line again **twice in 60 seconds**. For our evolutionary controller, I worked on the fitness functions and expanded the robot’s sensory inputs.
+For robotics, embedded systems or automation work, [email me](mailto:afwadh@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/afwadh/).
 
-<details>
-<summary><strong>Inspect the controller states and fitness function</strong></summary>
-
-The line controller switched from wall following back to the line at **22.048 s** and **48.320 s**. The team also tested light seeking and evolutionary control in separate Webots worlds.
-
-![Webots controller states over one minute](https://raw.githubusercontent.com/Afwadh4701/webots-epuck-controllers/main/docs/line-states.png)
-
-[Webots project](https://github.com/Afwadh4701/webots-epuck-controllers) · [Recording](https://github.com/Afwadh4701/webots-epuck-controllers/blob/main/data/line.csv) · [Fitness function](https://github.com/Afwadh4701/webots-epuck-controllers/blob/main/evolutionary-control/controllers/epuck_starter/fitness.py) · [Original plots](https://github.com/Afwadh4701/webots-epuck-controllers/tree/main/docs/original)
-
-</details>
-
-<a href="https://github.com/Afwadh4701/temperature-controlled-fan-system"><img src="./assets/field/fan.svg" alt="Temperature-controlled fan · PWM command by temperature · Open the firmware and Python dashboard" width="100%"></a>
-
-I wired an **ATmega328P** to a DHT11 sensor, LCD and motor driver. The firmware controls fan speed automatically, and my Python dashboard lets the operator check readings and override the fan.
-
-<details>
-<summary><strong>View the working prototype and dashboard</strong></summary>
-
-| Fan and controller | Python dashboard |
-| --- | --- |
-| ![Fan prototype running](https://raw.githubusercontent.com/Afwadh4701/temperature-controlled-fan-system/main/assets/hardware-running.jpg) | ![Temperature and controller readings in Tkinter](https://raw.githubusercontent.com/Afwadh4701/temperature-controlled-fan-system/main/assets/gui-analytics.png) |
-
-With the default thresholds, the PWM command steps from zero to **100/255 at 24 °C** and reaches full output at **30 °C**.
-
-[Video demo](https://youtu.be/PRpInFFTKfk) · [Circuit diagram](https://github.com/Afwadh4701/temperature-controlled-fan-system/blob/main/assets/circuit-schematic.png) · [Embedded C firmware](https://github.com/Afwadh4701/temperature-controlled-fan-system/blob/main/firmware/control.h)
-
-</details>
-
-<a href="https://github.com/Afwadh4701/matlab-image-processing"><img src="./assets/field/fourier.svg" alt="Image processing · Fourier reconstructions using two, four and ten coefficients · Open the MATLAB project" width="100%"></a>
-
-I traced a cross with **44 boundary points** and reconstructed it in MATLAB. Two Fourier coefficients produced a near circle. Ten recovered the corners with a root mean square displacement of **0.017 pixels**.
-
-<details>
-<summary><strong>Compare the reconstructed outlines</strong></summary>
-
-![The original cross and four reconstructions with increasing numbers of Fourier coefficients](https://raw.githubusercontent.com/Afwadh4701/matlab-image-processing/main/descriptor-comparison.png)
-
-[Fourier code](https://github.com/Afwadh4701/matlab-image-processing/blob/main/transforms/fourier_boundary.m) · [Skeleton extraction](https://github.com/Afwadh4701/matlab-image-processing/tree/main/skeletons) · [All MATLAB experiments](https://github.com/Afwadh4701/matlab-image-processing)
-
-</details>
-
-## Other team projects
-
-**Letter sorting gantry**  
-I helped simulate a conveyor and Cartesian gantry in MATLAB, Simulink and Stateflow. The system reads the surname on each letter, moves it to the pickup point and sorts it onto one of four shelves. Unreadable letters go to a separate bin.
-
-**Food recognition and calorie prediction**  
-Our team classified 17 food categories with **88.27% accuracy** using EfficientNetB0. For calorie prediction, a random forest trained on nutrition data reached **R² ≈ 0.98**.
-
-<details>
-<summary><strong>Education and internships</strong></summary>
-
-- **MSc Robotics** · Heriot-Watt University Dubai · 2025–2026
-- **B.Tech Robotics and Mechatronics** · CHRIST University, Bangalore · 2020–2024 · GPA 9.35/10
-- **Exchange programme** · THWS, Schweinfurt, Germany · Machine vision, industrial robotics and automation
-- **Tenzotech** · Web development and data analysis intern · 2023–2024
-- **Strokx Technologies** · Machine learning intern in 2023 and Python development intern in 2022
-
-</details>
+<img src="assets/closing.svg" alt="" width="100%">
